@@ -1,0 +1,1 @@
+Bienvenue sur le wiki du serveur M-Cube !
