@@ -1,2 +1,2 @@
-* Menu : 1. Utilisation : /menu
-       
+* Menu : Utilisation : /menu
+Permission : aucune
