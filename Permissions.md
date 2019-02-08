@@ -13,6 +13,7 @@
 * Fonctionnalités : 
     * "mcube.chest.x" : Ouvrir les coffres x étoiles
     * "mcube.home.x" : Maximum de x homes
+    * "mcube.spawner.take" : Récupérer les spawners
 
 * Menus : 
     * "mcube.menu.+" : Ouvrir le menu de préfixe UltraVIP+
