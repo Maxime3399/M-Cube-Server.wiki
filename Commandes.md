@@ -38,3 +38,18 @@
     * Console : Oui
     * Permission : "mcube.command.chest"
     * Confirmation : _aucune_
+* Home : 
+    * Utilisation : "/home {home}"
+    * Console : Non
+    * Permission : "mcube.command.home"
+    * Confirmation : _aucune_
+* Sethome : 
+    * Utilisation : "/sethome [home]"
+    * Console : Non
+    * Permission : "mcube.command.sethome"
+    * Confirmation : _aucune_
+* Delhome : 
+    * Utilisation : "/delhome [home]"
+    * Console : Non
+    * Permission : "mcube.command.delhome"
+    * Confirmation : Chat
