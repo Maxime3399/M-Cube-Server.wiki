@@ -10,7 +10,7 @@
     * "mcube.command.sethome" : Commande Sethome
     * "mcube.command.delhome" : Commande Delhome
 
-*Fonctionnalités : 
+* Fonctionnalités : 
     * "mcube.chest.x" : Ouvrir les coffres x étoiles
     * "mcube.home.x" : Maximum de x homes
 
