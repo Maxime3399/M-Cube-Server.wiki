@@ -14,6 +14,7 @@
     * "mcube.chest.x" : Ouvrir les coffres x étoiles
     * "mcube.home.x" : Maximum de x homes
     * "mcube.spawner.take" : Récupérer les spawners
+    * "mcube.maintenance" : Se connecter durant une maintenance
 
 * Menus : 
     * "mcube.menu.+" : Ouvrir le menu de préfixe UltraVIP+
