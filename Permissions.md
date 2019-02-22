@@ -16,6 +16,8 @@
     * "mcube.spawner.take" : Récupérer les spawners
     * "mcube.spawner.place" : Poser les spawners
     * "mcube.maintenance" : Se connecter durant une maintenance
+    * "mcube.expbank.create" : Créer une banque d'XP
+    * "mcube.expbank.x" : Maximum de x niveaux dans les banques d'XP
 
 * Menus : 
     * "mcube.menu.+" : Ouvrir le menu de préfixe UltraVIP+
