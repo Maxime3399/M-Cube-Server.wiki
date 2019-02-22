@@ -20,6 +20,7 @@
     * "mcube.expbank.create" : Créer une banque d'XP
     * "mcube.expbank.x" : Maximum de x niveaux dans les banques d'XP
     * "mcube.fly" : Voler
+    * "mcube.sign" : Couleurs sur les pancartes
 
 * Menus : 
     * "mcube.menu.+" : Ouvrir le menu de préfixe UltraVIP+
