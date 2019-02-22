@@ -53,3 +53,8 @@
     * Console : Non
     * Permission : "mcube.command.delhome"
     * Confirmation : Chat
+* Fly : 
+    * Utilisation : "/fly"
+    * Console : Non
+    * Permission : "mcube.command.fly"
+    * Confirmation : _aucune_
