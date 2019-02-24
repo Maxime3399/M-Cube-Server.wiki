@@ -21,6 +21,7 @@
     * "mcube.expbank.x" : Maximum de x niveaux dans les banques d'XP
     * "mcube.fly" : Voler
     * "mcube.sign" : Couleurs sur les pancartes
+    * "mcube.join" : Se connecter quand le serveur est pleins
 
 * Menus : 
     * "mcube.menu.+" : Ouvrir le menu de préfixe UltraVIP+
